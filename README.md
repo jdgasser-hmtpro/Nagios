@@ -1,4 +1,6 @@
 # Docker-Nagios
+2026 11 27
+Mise à jour de l'image
 
 Docker image for Nagios
 
